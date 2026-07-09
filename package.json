@@ -1,0 +1,14 @@
+{
+  "name": "HospitalityBot",
+  "version": "1.0.0",
+  "description": "Custom bot made for the Animal Hospitality discord server.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "mongoose": "^8.1.1",
+    "dotenv": "^16.4.1"
+  }
+}
